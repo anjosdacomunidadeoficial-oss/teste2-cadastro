@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{ --bg:#06080a; --panel:#0e1518; --accent:#1fc6d1; --text:#eaf6f7; }
+body { @apply bg-[#06080a] text-[#eaf6f7] antialiased; }
+.embedded-page { @apply bg-[var(--panel)] p-6 rounded-xl border border-white/5 shadow-lg; }
+.active { @apply bg-gradient-to-r from-accent/10 to-transparent border-l-4 border-accent pl-4 text-white; }
